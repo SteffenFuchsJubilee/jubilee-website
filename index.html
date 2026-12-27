@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jubilee e.V.</title>
+<script>
+// Browser mit Deutsch in der Sprachliste bekommen die deutsche Seite, alle anderen die englische.
+var langs = navigator.languages || [navigator.language || ''];
+var german = langs.some(function (l) { return /^de\b/i.test(l); });
+location.replace(german ? 'de/' : 'en/');
+</script>
+<style>body{margin:0;background:#f5f2e9;color:#24483c;font:18px/1.65 Arial,Helvetica,sans-serif;text-align:center;padding:20vh 20px}a{color:#24483c}</style>
+</head><body><h1>Jubilee e.V.</h1><p><a href="de/">Deutsch</a> · <a href="en/">English</a></p></body></html>
